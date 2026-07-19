@@ -76,12 +76,6 @@ The system incorporates multiple machine learning techniques to improve fraud de
 
 ---
 
-# 🏗️ System Architecture
-
-
-![System Architecture](design/system_architecture(2).png)
-
-
 # 🛠️ Technology Stack
 
 | Category | Technology |
